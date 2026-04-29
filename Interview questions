@@ -1,0 +1,11 @@
+what is Schema?
+what is mongoose?
+what is mern?
+what is react?
+what is next js?
+what is use of npm init -y
+npm i cors express body-parser mongoose (express = web server create kare, mongoose = mongodb jode intrect karva server side par, body-parser= json na data recived send karva use thay, cors (Cross-Origin Resource Sharing)= data use karva mate thay )
+const express = require('express')
+const port = process.env.port || 5000
+res.send vs res.get vs app.listen
+mongoose.connect vs 

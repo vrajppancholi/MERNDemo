@@ -1,0 +1,127 @@
+npx create-react-app blog_client
+mkdir blog_server
+cd .\blog_client\
+npm init -y
+npm i cors express body-parser mongoose (express = web server create kare, mongoose = mongodb jode intrect karva server side par, body-parser= json na data recived send karva use thay, cors (Cross-Origin Resource Sharing)= data use karva mate thay )
+
+after this app.js we create in blog_server
+
+const express = require('express')
+const bodyParser = require('body-parser')
+const cors = require('cors')
+
+const app = express()
+app.use(bodyParser.json())
+app.use(cors())
+const port = process.env.port || 5000
+
+app.get('/',(req,res)=>{
+    res.send('welcome to new life')
+})
+app.listen(port, ()=>{
+    console.log(`hello server ${port}`);
+})
+
+in package.json
+"scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev":"nodemon app.js"
+},
+
+then start server
+
+npm run dev
+
+create new file db.js in blog_server
+add this line in app.js
+const db = require('./db')
+
+db.js
+const mongoose = require("mongoose")
+// connect with mongo db
+mongoose.connect('mongodb://192.168.29.215:27017/blog_mern')
+
+// check connected or not
+mongoose.connection.on('connected',()=>{
+    console.log('Connected to database');  
+})
+
+mongoose.connection.on('error',(err)=>{
+    console.log("Connection Error: ",err); 
+})
+// run like $sql
+module.exports = mongoose
+
+npm i dotenv
+npm i bcruptjs
+dycript
+user_dob: bcrypt.hashSync(req.body.user_dob,10),
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://lovable.dev/projects/ec7cdb7e-e18b-4266-8152-124c0491dc83
+remove this
+Sunshine Infotech
+Society Management Solutions • www.sunshineinfotech.in
+and after delete account button line next line in show social medai icons with colors
+and then write
+Safety at Your Fingertips 
+then version 1.0.12.12
+and change project name =RakshaKavach
+and make loader type of this name and logo 
+
+
+https://lovable.dev/projects/d0d55895-c87d-4ad0-835f-522107678628
+after view id proof button next logout button then show 
+Delete Account·Privacy Policy·Terms button then 
+remove this Society Management Solutions • www.sunshineinfotech.in
+write Safety at Your Fingertips 
+then version 1.0.12.12
+and change logo like RakshaKavach
+in profile add option to change language and on change full project langaugge will be change
