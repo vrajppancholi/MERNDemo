@@ -1,14 +1,29 @@
-require('dotenv').config();
+require("dotenv").config();
 const mongoose = require("mongoose");
-const dburl=process.env.DB_URL;
-mongoose.connect(dburl);
 
-mongoose.connection.on("connected", () => {
-  console.log("Connected to database");
+// Load MongoDB URL from environment variables
+const dburl = process.env.DB_URL;
+
+// If DB_URL is missing, crash early with a clear message
+if (!dburl) {
+  console.error("❌ DB_URL is not defined in .env file");
+  process.exit(1);
+}
+
+// connectDB is called once at app startup
+async function connectDB() {
+  try {
+    await mongoose.connect(dburl);
+    console.log("✅ MongoDB Connected");
+  } catch (error) {
+    console.error("❌ MongoDB connection error:", error.message);
+    process.exit(1);
+  }
+}
+
+// Log when MongoDB disconnects unexpectedly
+mongoose.connection.on("disconnected", () => {
+  console.log("⚠️  MongoDB disconnected");
 });
 
-mongoose.connection.on("error", (err) => {
-  console.log("Connection Error: ", err);
-  process.exit(1); // Optional: exit process on connection error
-});
-module.exports = mongoose;
+module.exports = connectDB;

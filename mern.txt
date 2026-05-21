@@ -1,9 +1,75 @@
+local - laptop
+remot - github
+
+cd = change directory
+ls = check all files
+ls -a = check hidden files for .git and .git is github file
+mkdir = create new folder
+cls = cleaner terminal
+...
+
+in vs code soing U symbol (blue color) with file means untrack file
+in vs code soing dot symbol (yellow color) with file means modified file
+
+download code from git to laptop
+clone - github thi copy thay local ma
+git clone https:git...(past url of project)
+
+git status  = check project status
+untracked = new files that git dosent yet track
+modified = changes
+unmodified = unchanges
+staged= file is ready to be committed
+
+Add = git add file_name (add new and change file in git stagin area)
+
+Commit = it is the record of change
+git commit -m "main file folder remove"
+
+
+push - upload local repo content to remote repo
+git push origin main (origin = )
+
+new project which create in laptop first now we upload in git
+git init
+git add . = add all files
+git commit -m "mernstack demo"
+git status
+
+
+git remove add origin {Link}
+git remore -v (to veify remote)
+git branch (to check branch)
+git branch -M main (to rename branch)
+git push origin main
+git push origin -u origin main
+
+git push -u origin main --force
+git config --global credential.helper manager
+git rm -r --cached node_modules
+git commit -m "Removed node_modules"
+git push
+
+git branch
+git checkout -b sunshine
+git checkout sunshine
+git checkout -M vraj
+git checkout -d sunshine
+
+git diff vraj
+git merge vraj
+
+
+
+npm install create-react-app
+
+
 npx create-react-app blog_client
 mkdir blog_server
 cd .\blog_client\
-npm init -y
+npm init -y - create package.json
 npm i cors express body-parser mongoose (express = web server create kare, mongoose = mongodb jode intrect karva server side par, body-parser= json na data recived send karva use thay, cors (Cross-Origin Resource Sharing)= data use karva mate thay )
-
+npm i nodemon = auto start server
 after this app.js we create in blog_server
 
 const express = require('express')
@@ -61,6 +127,46 @@ user_dob: bcrypt.hashSync(req.body.user_dob,10),
 
 
 
+⚡ Shortcut Keys (VS Code)
+
+Since you're coding daily, use these:
+
+Ctrl + / → Comment line
+Ctrl + Shift + L → Select all same words
+Alt + ↑ / ↓ → Move line
+Ctrl + Space → IntelliSense
+Ctrl + Shift + P → Command palette
+Ctrl + D → Select next same word
+
+🎯 Interview Questions You Can Expect
+Q1: Why dotenv?
+
+👉 Security + environment separation
+
+Q2: What is Mongoose?
+
+👉 ODM for MongoDB
+
+Q3: Difference between MongoDB and Mongoose?
+MongoDB → Database
+Mongoose → Wrapper/ODM
+Q4: What happens if DB connection fails?
+
+👉 error event triggers → process exits
+
+Q5: Why use async/await?
+
+👉 Cleaner + better error handling
+
+What is process?
+
+process is a global object in Node.js (provided by runtime, not your code).
+
+It represents the current running Node.js process.
+It gives access to:
+environment variables (env)
+current directory
+exit control
 
 
 

@@ -9,3 +9,4 @@ const express = require('express')
 const port = process.env.port || 5000
 res.send vs res.get vs app.listen
 mongoose.connect vs 
+use of .env
